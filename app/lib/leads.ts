@@ -21,7 +21,8 @@ const SHEET_URLS: Record<LeadSheet, string> = {
 const TELECRM_URL = "https://next-api.telecrm.in/enterprise/693aa4b36bf326aaee649c24/autoupdatelead";
 
 // Forms that also go to TeleCRM (needs the TELECRM_TOKEN env var).
-// speciality must exactly match an option of TeleCRM's "Speciality" dropdown.
+// speciality and path must exactly match options of TeleCRM's "Speciality" and
+// "Landing Page" dropdowns: campaigns filter on them.
 const TELECRM_PAGES: Partial<Record<LeadSheet, { path: string; speciality: string }>> = {
   spine: { path: "/spine", speciality: "Orthopaedics" },
   "knee-hip": { path: "/knee-and-hip", speciality: "Orthopaedics" },
@@ -81,7 +82,7 @@ async function sendToTeleCRM(page: { path: string; speciality: string }, fields:
     method: "POST",
     headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
     body: JSON.stringify({
-      fields: { name: Name, phone: `91${Phone}`, speciality: page.speciality },
+      fields: { name: Name, phone: `91${Phone}`, speciality: page.speciality, landing_page: page.path },
       actions: [
         {
           type: "SYSTEM_NOTE",
