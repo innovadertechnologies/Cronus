@@ -14,16 +14,11 @@ export async function submitSpineLead(
   formData: FormData
 ): Promise<SpineLeadFormState> {
   const name = String(formData.get("name") ?? "").trim();
-  const email = String(formData.get("email") ?? "").trim();
   const phone = normalizeIndianPhone(String(formData.get("phone") ?? ""));
   const concern = String(formData.get("concern") ?? "").trim();
 
   if (!name) {
     return { success: false, error: "Please enter your name." };
-  }
-
-  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    return { success: false, error: "Please check your email address, e.g. name@example.com." };
   }
 
   if (!phone) {
@@ -33,7 +28,6 @@ export async function submitSpineLead(
   recordLead("spine", {
     Name: name,
     Phone: phone,
-    Email: email,
     Concern: concern,
   });
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { JsonLd } from "@/app/components/json-ld";
+import { WhatsappButton } from "@/app/components/whatsapp-button";
 import { LANDING_PAGES, landingPageSchema, pageMetadata } from "@/app/lib/seo";
 import { KNEE_HIP_FAQS } from "./components/faq-data";
 import { Navbar } from "./components/navbar";
@@ -54,6 +55,7 @@ export default function KneeHipPage() {
         </main>
         <Footer />
         <StickyMobileCTA />
+        <WhatsappButton id="knee-hip-floating-whatsapp-btn" service="hip and knee" />
       </div>
 
       {/* Knee & Hip Meta Pixel (noscript) */}

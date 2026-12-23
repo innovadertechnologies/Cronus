@@ -39,7 +39,7 @@ export function FinalCTA() {
               </p>
             </div>
 
-            <SpineForm idPrefix="cta" withEmail compact className="w-full md:max-w-md md:justify-self-end" />
+            <SpineForm idPrefix="cta" compact className="w-full md:max-w-md md:justify-self-end" />
           </div>
         </div>
       </div>

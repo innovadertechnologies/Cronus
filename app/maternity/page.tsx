@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { JsonLd } from "@/app/components/json-ld";
+import { WhatsappButton } from "@/app/components/whatsapp-button";
 import { LANDING_PAGES, landingPageSchema, pageMetadata } from "@/app/lib/seo";
 import { MATERNITY_FAQS } from "./components/faq-data";
 import { Hero } from "./components/hero";
@@ -39,6 +40,7 @@ export default function MaternityPage() {
         </main>
         <Footer />
         <StickyMobileCTA />
+        <WhatsappButton id="maternity-floating-whatsapp-btn" service="maternity" />
       </div>
 
       {/* Maternity Meta Pixel (noscript) */}

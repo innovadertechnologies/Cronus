@@ -88,35 +88,20 @@ export function AppointmentForm({
               />
             </div>
 
-            <div className="grid grid-cols-2 gap-3">
-              <div>
-                <label htmlFor={`${idPrefix}-phone`} className="sr-only">
-                  Phone Number
-                </label>
-                <input
-                  id={`${idPrefix}-phone`}
-                  name="phone"
-                  type="tel"
-                  required
-                  inputMode="tel"
-                  autoComplete="tel"
-                  placeholder="Phone Number"
-                  className="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-[#1B2936] placeholder:text-slate-400 transition-colors focus:border-[#129EA8] focus:outline-none focus:ring-4 focus:ring-[#129EA8]/15"
-                />
-              </div>
-              <div>
-                <label htmlFor={`${idPrefix}-email`} className="sr-only">
-                  Email Address
-                </label>
-                <input
-                  id={`${idPrefix}-email`}
-                  name="email"
-                  type="email"
-                  autoComplete="email"
-                  placeholder="Email Address"
-                  className="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-[#1B2936] placeholder:text-slate-400 transition-colors focus:border-[#129EA8] focus:outline-none focus:ring-4 focus:ring-[#129EA8]/15"
-                />
-              </div>
+            <div>
+              <label htmlFor={`${idPrefix}-phone`} className="sr-only">
+                Phone Number
+              </label>
+              <input
+                id={`${idPrefix}-phone`}
+                name="phone"
+                type="tel"
+                required
+                inputMode="tel"
+                autoComplete="tel"
+                placeholder="Phone Number"
+                className="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-[#1B2936] placeholder:text-slate-400 transition-colors focus:border-[#129EA8] focus:outline-none focus:ring-4 focus:ring-[#129EA8]/15"
+              />
             </div>
 
             <div>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { JsonLd } from "@/app/components/json-ld";
+import { WhatsappButton } from "@/app/components/whatsapp-button";
 import { LANDING_PAGES, landingPageSchema, pageMetadata } from "@/app/lib/seo";
 import { UROLOGY_FAQS } from "./components/faq-data";
 import { Navbar } from "./components/navbar";
@@ -52,6 +53,7 @@ export default function UrologyPage() {
         </main>
         <Footer />
         <StickyMobileCTA />
+        <WhatsappButton id="urology-floating-whatsapp-btn" service="urology" />
       </div>
 
       <noscript>

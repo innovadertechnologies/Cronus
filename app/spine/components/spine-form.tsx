@@ -23,13 +23,11 @@ export function SpineForm({
   id,
   idPrefix = "spine",
   className = "",
-  withEmail = false,
   compact = false,
 }: {
   id?: string;
   idPrefix?: string;
   className?: string;
-  withEmail?: boolean;
   // Drops the intro line and tightens padding, for placing the form inside a banner.
   compact?: boolean;
 }) {
@@ -63,21 +61,6 @@ export function SpineForm({
             className={inputClass}
           />
         </div>
-        {withEmail && (
-          <div>
-            <label htmlFor={`${idPrefix}-email`} className="sr-only">
-              Email
-            </label>
-            <input
-              id={`${idPrefix}-email`}
-              name="email"
-              type="email"
-              autoComplete="email"
-              placeholder="Enter Your Email"
-              className={inputClass}
-            />
-          </div>
-        )}
         <div>
           <label htmlFor={`${idPrefix}-phone`} className="sr-only">
             Phone Number

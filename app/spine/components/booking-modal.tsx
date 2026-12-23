@@ -42,7 +42,7 @@ export function BookingModalProvider({ children }: { children: ReactNode }) {
             >
               <X className="h-4 w-4" />
             </button>
-            <SpineForm idPrefix="modal" withEmail />
+            <SpineForm idPrefix="modal" />
           </div>
         </div>
       )}

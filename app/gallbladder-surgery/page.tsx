@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { JsonLd } from "@/app/components/json-ld";
+import { WhatsappButton } from "@/app/components/whatsapp-button";
 import { LANDING_PAGES, landingPageSchema, pageMetadata } from "@/app/lib/seo";
 import { BookingModalProvider } from "@/app/gallbladder-surgery/components/booking-modal";
 import { Navbar } from "@/app/gallbladder-surgery/components/navbar";
@@ -46,6 +47,7 @@ export default function GallbladderSurgeryPage() {
 
         <Footer />
         <StickyMobileCta />
+        <WhatsappButton id="gallbladder-floating-whatsapp-btn" service="gallbladder" />
       </div>
 
       {/* Gallbladder Meta Pixel (noscript) */}

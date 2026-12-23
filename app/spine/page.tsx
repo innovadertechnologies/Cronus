@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/app/components/json-ld";
+import { WhatsappButton } from "@/app/components/whatsapp-button";
 import { LANDING_PAGES, landingPageSchema, pageMetadata } from "@/app/lib/seo";
 import { SPINE_FAQS } from "./components/faq-data";
 import { Navbar } from "./components/navbar";
@@ -45,6 +46,7 @@ export default function SpinePage() {
       </main>
       <Footer />
       <StickyMobileCTA />
+      <WhatsappButton id="spine-floating-whatsapp-btn" service="spine" />
     </BookingModalProvider>
   );
 }

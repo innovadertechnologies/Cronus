@@ -15,7 +15,6 @@ export async function submitHerniaLead(
 ): Promise<LeadFormState> {
   const name = String(formData.get("name") ?? "").trim();
   const phone = normalizeIndianPhone(String(formData.get("phone") ?? ""));
-  const email = String(formData.get("email") ?? "").trim();
   const problem = String(formData.get("problem") ?? "").trim();
 
   if (!name) {
@@ -29,7 +28,6 @@ export async function submitHerniaLead(
   recordLead("hernia", {
     Name: name,
     Phone: phone,
-    Email: email,
     Problem: problem,
   });
 
@@ -42,7 +40,6 @@ export async function submitGallbladderLead(
 ): Promise<LeadFormState> {
   const name = String(formData.get("name") ?? "").trim();
   const phone = normalizeIndianPhone(String(formData.get("phone") ?? ""));
-  const email = String(formData.get("email") ?? "").trim();
   const preferredDate = String(formData.get("preferredDate") ?? "").trim();
   const condition = String(formData.get("condition") ?? "").trim();
 
@@ -57,7 +54,6 @@ export async function submitGallbladderLead(
   recordLead("gallbladder", {
     Name: name,
     Phone: phone,
-    Email: email,
     Condition: condition,
     "Preferred Date": preferredDate,
   });

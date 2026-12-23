@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { JsonLd } from "@/app/components/json-ld";
+import { WhatsappButton } from "@/app/components/whatsapp-button";
 import { LANDING_PAGES, landingPageSchema, pageMetadata } from "@/app/lib/seo";
 import { HERNIA_FAQS } from "@/app/components/faq-data";
 import { AnnouncementBar } from "@/app/components/announcement-bar";
@@ -42,6 +43,7 @@ export default function Home() {
 
         <Footer />
         <StickyMobileCta />
+        <WhatsappButton id="hernia-floating-whatsapp-btn" service="hernia" />
       </div>
 
       {/* Hernia Meta Pixel (noscript) */}
